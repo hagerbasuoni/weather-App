@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Application</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="header">
+      <div class="logo">
+        <img src="899683.png" alt="Weather Icon" class="weather-icon" />
+        <h1 class="title">Weather</h1>
+      </div>
+    </div>
+    
+
+    <form>
+      <input id="input" type="search" placeholder="Enter City Name" />
+      <button id="srchbtn">Show Weather Results</button>
+    </form>
+    <section class="unit-selection">
+      <h5 class="unit-label">Select Unit:</h5>
+      <div>
+        <input type="radio" id="celsius" name="unit" value="°C" checked />
+        <label for="celsius">°C</label>
+      </div>
+      <div>
+        <input
+          type="radio"
+          id="Fahrenheit"
+          name="unit"
+          value="°F"
+          onchange="Displayinfahrenheit()"
+        />
+        <label for="Fahrenheit">°F</label>
+      </div>
+    </section>
+    <div id="display"></div>
+  </body>
+  <script src="Script.js"></script>
+</html>
